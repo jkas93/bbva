@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711226002102",
+    "project_id": "bbva-63182",
+    "storage_bucket": "bbva-63182.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711226002102:android:36381229705ea8e59bb417",
+        "android_client_info": {
+          "package_name": "com.example.bbva2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOsoh16Aw4821JfQxUWdSAeYqNjbVuDEM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
