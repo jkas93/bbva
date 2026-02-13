@@ -9,7 +9,6 @@ class ContactService {
   Future<void> saveContact(String phone, String name) async {
     try {
       if (kIsWeb) {
-        print('[WEB MOCK] Saving contact: $name ($phone)');
         return; // Mock success on web
       }
       await _contactsCollection.doc(phone).set({
@@ -18,7 +17,6 @@ class ContactService {
         'updated_at': FieldValue.serverTimestamp(),
       });
     } catch (e) {
-      print('Error saving contact: $e');
       rethrow;
     }
   }
@@ -27,7 +25,6 @@ class ContactService {
   Future<String?> getContactName(String phone) async {
     try {
       if (kIsWeb) {
-        print('[WEB MOCK] Getting contact for: $phone');
         return "Usuario Prueba Web"; // Mock data on web
       }
       DocumentSnapshot doc = await _contactsCollection.doc(phone).get();
@@ -36,7 +33,6 @@ class ContactService {
       }
       return null;
     } catch (e) {
-      print('Error getting contact: $e');
       return null;
     }
   }
